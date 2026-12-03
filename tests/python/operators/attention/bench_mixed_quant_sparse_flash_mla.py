@@ -266,6 +266,7 @@ def generate_inputs(spec, generator):
             q=q,
             sinks=sinks,
             cu_seqlens_q=cu_seqlens_q,
+            quant_mode=1,
             ori_kv=ori_kv,
             ori_block_table=ori_table,
             ori_sparse_indices=ori_indices,
